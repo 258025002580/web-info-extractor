@@ -11,9 +11,19 @@ dependencies = [
     "beautifulsoup4>=4.15.0",
     "requests>=2.34.2",
 ]
+keywords = ["html", "web-scraping", "cli", "link-extractor"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent",
+    "Topic :: Utilities",
+]
 
 [project.scripts]
 web-info-extractor = "web_info_extractor:main"
+
+[project.urls]
+Repository = "https://github.com/258025002580/web-info-extractor"
 
 [[tool.uv.index]]
 url = "https://pypi.tuna.tsinghua.edu.cn/simple"
