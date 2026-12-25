@@ -1,0 +1,16 @@
+.git
+.gitignore
+.venv
+venv
+dist
+build
+*.egg-info
+__pycache__
+*.py[cod]
+.pytest_cache
+.ruff_cache
+.coverage
+coverage.xml
+htmlcov
+.pre-commit-config.yaml
+AGENTS.md
