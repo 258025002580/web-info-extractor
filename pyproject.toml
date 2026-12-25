@@ -1,0 +1,17 @@
+[project]
+name = "web-info-extractor"
+version = "0.1.0"
+description = "提取网页标题与超链接的 Python 小工具"
+readme = "README.md"
+authors = [
+    { name = "BE YANG TI", email = "3380389054@qq.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+web-info-extractor = "web_info_extractor:main"
+
+[build-system]
+requires = ["uv_build>=0.11.28,<0.12.0"]
+build-backend = "uv_build"
